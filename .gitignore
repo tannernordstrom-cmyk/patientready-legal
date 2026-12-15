@@ -1,5 +1,8 @@
 # local agent tooling
 .claude/settings.local.json
+# AI rule files stay on this Mac: this repo is public and GitHub Pages serves every file in it
+AGENTS.md
+CLAUDE.md
 .DS_Store
 ~$*
 *.docx~
